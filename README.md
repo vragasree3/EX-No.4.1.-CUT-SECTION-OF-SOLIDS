@@ -47,7 +47,7 @@ Add any fillets or chamfers shown in the drawing. Check the model from the top, 
 <img width="364" height="173" alt="Screenshot 2026-11-09 171520" src="https://github.com/user-attachments/assets/025b9fe8-3904-4fc9-a4df-4b845906e0bb" />
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+<img width="622" height="597" alt="Screenshot 2026-12-01 150813" src="https://github.com/user-attachments/assets/8dae020b-4339-48c9-bb00-9e61ee0d02f3" />
 
 ## OUTPUT:
 <img width="988" height="708" alt="Screenshot 2026-11-22 125526" src="https://github.com/user-attachments/assets/081502c0-5e6e-4fd5-9d48-6b6006172cee" />
